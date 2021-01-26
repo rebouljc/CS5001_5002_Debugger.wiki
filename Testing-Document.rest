@@ -134,10 +134,10 @@ Test ID  Normal/ Abnormal  Blackbox/ Whitebox  Functional/ Performance  Unit/ In
 1        Normal            Blackbox            Functional               Integration
 2        Abnormal          Blackbox            Functional               Integration
 3        Normal            Blackbox            Functional               Integration
-4        N/A               N/A                 N/A                      N/A 
-5        N/A               N/A                 N/A                      N/A 
-6        N/A               N/A                 N/A                      N/A 
-7        N/A               N/A                 N/A                      N/A 
+4        Normal            Blackbox            Functional               Integration
+5        Normal            Blackbox            Functional               Integration
+6        Normal            Blackbox            Functional               Integration
+7        Normal            Blackbox            Functional               Integration
 8        N/A               N/A                 N/A                      N/A 
 9        N/A               N/A                 N/A                      N/A 
 10       N/A               N/A                 N/A                      N/A 
