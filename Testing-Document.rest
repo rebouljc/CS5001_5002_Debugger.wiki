@@ -32,3 +32,12 @@ Start Abnormal Target Program
 
 Test Case Matrix
 ================
+
+=======  ================  ==================  =======================  =================
+Test ID  Normal/ Abnormal  Blackbox/ Whitebox  Functional/ Performance  Unit/ Integration
+=======  ================  ==================  =======================  =================
+1        Normal            Blackbox            Functional               Integration
+2        Abnormal          Blackbox            Functional               Integration
+=======  ================  ==================  =======================  =================
+
+
