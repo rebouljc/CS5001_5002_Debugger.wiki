@@ -1,0 +1,34 @@
+Smashin' Debugger Testing Document
+**********************************
+Initially the testing for Smashin' Debugger will focus on the user perspective. We want to make sure the program can be installed and used easily without crashing and without unreliable behavior. As the internal debugger API is developed, we will add API test cases. Until we can understand where automated testing can be applied, all test cases will require manual human interaction. 
+
+Test Case Descriptions
+======================
+
+User Test Cases
+^^^^^^^^^^^^^^^
+
+Start Normal Target Program
+""""""""""""""""""""
+:Test ID: 1
+:Type: Blackbox - Normal - Functional - Integration
+:Purpose: To test the behavior of starting and debugging a target application.
+:Description: 
+    1. Enter the target path of an executable to debug
+    2. Press the `Start` button
+:Expected results: The target program should start and the debugger should indicate that the target program has launched
+    
+
+
+Start Abnormal Target Program
+""""""""""""""""""""
+:Test ID: 2
+:Type: Blackbox - Abnormal - Functional - Integration
+:Purpose: To test the behavior of attempting to start an invalid path as an application.
+:Description: 
+    1. Enter an invalid path to the start window
+    2. Press the `Start` button
+:Expected results: The debugger should indicate to the user that the path is invalid
+
+Test Case Matrix
+================
