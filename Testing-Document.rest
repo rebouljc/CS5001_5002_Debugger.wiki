@@ -43,40 +43,59 @@ Verify list of running processes is correctly displayed while running applicatio
 :Expected results: A list of all running processes on a given system should be displayed while launching the application in the Windows OS.
 
 
-Unwritten Name
+Set Breakpoint and verify that program pauses at the breakpoint
 """"""""""""""""""""
 :Test ID: 4
-:Type: 
-:Purpose: 
+:Type: Blackbox - Normal - Functional - Integration
+:Purpose: To test if a user can set a breakpoint and if the system pause where the breakpoint is correctly
 :Description: 
-:Expected results: 
+    1. Launch the application
+    2. Enter the target path of an executable to debug
+    3. Set a Breakpoint
+    4. Press the 'Start' Button
+:Expected results: The debugger should pause where the breakpoint was set
 
 
-Unwritten Name
+Continue
 """"""""""""""""""""
 :Test ID: 5
-:Type: 
-:Purpose: 
+:Type: Blackbox - Normal - Functional - Integration
+:Purpose: To test if a user can continue the program after hitting a breakpoint
 :Description: 
-:Expected results: 
+    1. Launch the application
+    2. Enter the target path of an executable to debug
+    3. Set a Breakpoint
+    4. Press the 'Start' Button
+    5. Press the 'Continue' Button
+:Expected results: The debugger should continue executing the program until it reaches another breakpoint or the program finishes
 
 
-Unwritten Name
+Step Forward
 """"""""""""""""""""
 :Test ID: 6
-:Type: 
-:Purpose: 
+:Type: Blackbox - Normal - Functional - Integration
+:Purpose: To test if a user can step through the code in pieces once the program has hit a breakpoint
 :Description: 
-:Expected results: 
+    1. Launch the application
+    2. Enter the target path of an executable to debug
+    3. Set a Breakpoint
+    4. Press the 'Start' Button
+    5. Press the 'Step Forward' Button
+:Expected results: The debugger should step forward to the next section of code
 
 
-Unwritten Name
+Stop
 """"""""""""""""""""
 :Test ID: 7
-:Type: 
-:Purpose: 
+:Type: Blackbox - Normal - Functional - Integration
+:Purpose: To test that a user can stop executing the code when at a breakpoint or stepping through it.
 :Description: 
-:Expected results: 
+    1. Launch the application
+    2. Enter the target path of an executable to debug
+    3. Set a Breakpoint
+    4. Press the 'Start' Button
+    5. Press the 'Stop' Button
+:Expected results: The debugger should stop executing the current program
 
 
 Unwritten Name
