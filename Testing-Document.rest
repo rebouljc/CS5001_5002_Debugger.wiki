@@ -30,6 +30,18 @@ Start Abnormal Target Program
     2. Press the `Start` button
 :Expected results: The debugger should indicate to the user that the path is invalid
 
+Verify list of running processes is correctly displayed while running application in Windows OS.
+""""""""""""""""""""
+:Test ID: 3
+:Type: Blackbox - Normal - Functional - Integration
+:Purpose: To test whether the full list of all running processes is displayed.
+:Description: 
+    1. Launch the application.
+    2. Navigate to the "Processes" window.
+    3. Verify that the list of all running processes is displayed.
+
+:Expected results: A list of all running processes on a given system should be displayed while launching the application in the Windows OS.
+
 Test Case Matrix
 ================
 
@@ -38,6 +50,7 @@ Test ID  Normal/ Abnormal  Blackbox/ Whitebox  Functional/ Performance  Unit/ In
 =======  ================  ==================  =======================  =================
 1        Normal            Blackbox            Functional               Integration
 2        Abnormal          Blackbox            Functional               Integration
+3        Normal            Blackbox            Functional               Integration
 =======  ================  ==================  =======================  =================
 
 
