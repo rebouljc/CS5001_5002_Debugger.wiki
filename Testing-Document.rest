@@ -162,10 +162,8 @@ Execute Debugger Exception Hook and Catch Debugee Exception
         library.  
     4.	The debugger should then catch the exception and call the filter function.  
     5.	The filter function can then obtain the exception code via a call to the DWORD GetExceptionCode macro in the Windows API and compared with the 
-        types of exceptions in the GetExceptionCode macro at:
-        https://docs.microsoft.com/en-us/windows/win32/debug/getexceptioncode .  
-6.	If an exception does not occur, the process containing the filter function will not return, or it can be set to return a value of null.  
-
+        types of exceptions in the GetExceptionCode macro at https://docs.microsoft.com/en-us/windows/win32/debug/getexceptioncode . 
+    6.	If an exception does not occur, the process containing the filter function will not return, or it can be set to return a value of null.  
 :Expected results: The execution of steps 1-5 should lead to an exception being thrown that matches 
                    one of the listed DWORD exceptions in the Windows API.  This can be verified by 
                    either converting the exception into a message that is retained in a struct/class 
