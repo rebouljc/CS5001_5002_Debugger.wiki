@@ -1,0 +1,25 @@
+*****************
+Smashin' Debugger
+*****************
+Below is an overview of the debugger
+    1. `Start Window`_
+    2. `Processes Display`_
+
+.. image:: https://raw.githubusercontent.com/rebouljc/CS5001_5002_Debugger/wiki/images/overview.png
+
+
+************
+Start Window
+************
+.. image:: https://raw.githubusercontent.com/rebouljc/CS5001_5002_Debugger/wiki/images/start_window.png
+
+Here you can type in the full path of the target program you would like to debug. Pressing the **Start Button** will launch the target program.
+
+*****************
+Processes Display
+*****************
+.. image:: https://raw.githubusercontent.com/rebouljc/CS5001_5002_Debugger/wiki/images/processes_window.png
+
+The **Processes Display** shows the list of current processes running on the machine. 
+There is a filter on the right-hand side of the Processes Display. This will let you filter for a process by name.
+Typing in ``-x`` will filter out all instances of ``x``. Typing in ``x`` without the ``-`` will filter for all instances of ``x``
