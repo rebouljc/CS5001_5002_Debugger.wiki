@@ -38,6 +38,8 @@ Instructions for using the Source Code Viewer Window
   * `Opening a File`_
   * `Closing a File`_
   * `Saving a File`_
+  * `Opening a File in a New Source Code Viewer Window`_
+  * `Cutting/Copying/Pasting a line of text in a Source Code Viewer Window`_
 *************
 *************
 Opening a File
@@ -66,3 +68,16 @@ To **Save a File**:
  4. Alternatively, to cancel the current **Open** operation and return to your current editing work, click on the **Cancel** button. 
 
 .. image:: https://github.com/rebouljc/CS5001_5002_Debugger/blob/master/SrcCodeViewer_Screenshots/SrcViewer_3.png
+************
+  Opening a File in a New Source Code Viewer Window
+************
+To **Open a File in a New Source Code Viewer Window:
+ 1. Click on the **Open File in New Window** command within the **File** menu.
+ 2. A new blank **Source Code Viewer Window** will be created, in which either the same file or another file can be independently edited.
+ 3. The user can create as many instances of the **Source Code Viewer Window** as are desired.  
+
+.. image:: https://github.com/rebouljc/CS5001_5002_Debugger/blob/master/SrcCodeViewer_Screenshots/SrcViewer_4.png
+
+************
+  Cutting/Copying/Pasting a line of text in a Source Code Viewer Window
+************
