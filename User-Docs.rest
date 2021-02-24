@@ -27,4 +27,4 @@ Typing in ``-x`` will filter out all instances of ``x``. Typing in ``x`` without
 **************************
 Source Code Viewer Window
 **************************
-..image::
+..image::https://github.com/rebouljc/CS5001_5002_Debugger/blob/master/SrcCodeViewer_Screenshots/SrcViewer_1.png
