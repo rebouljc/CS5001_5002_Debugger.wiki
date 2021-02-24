@@ -4,11 +4,10 @@ Smashin' Debugger
 Below is an overview of the debugger
     1. `Start Window`_
     2. `Processes Display`_
+    3. `Source Code Viewer Window`_
 
 .. image:: https://raw.githubusercontent.com/rebouljc/CS5001_5002_Debugger/wiki/images/overview.png
 
-
-*************
 Start Window
 *************
 .. image:: https://raw.githubusercontent.com/rebouljc/CS5001_5002_Debugger/wiki/images/start_window.png
@@ -30,5 +29,13 @@ Source Code Viewer Window
 .. image:: https://github.com/rebouljc/CS5001_5002_Debugger/blob/master/SrcCodeViewer_Screenshots/SrcViewer_1.png
 
 The **Source Code Viewer Window** allows the user to:
-* Load and edit the code in a given source file from any file extension.
-* Set breakpoints on given lines of source code so that the debugger can forward that information to the app which is being debugged and halt processing at that line, so that the state of that application can be analyzed.
+  * Load and edit the code in a given source file from any file extension.
+  * Set breakpoints on given lines of source code so that the debugger can forward that information to the app which is being debugged and halt processing at that line, so that the state of that application can be analyzed.
+
+*************
+Instructions for using the Source Code Viewer Window
+*************
+  * `Opening a file`_
+*************
+Opening a file
+*************
