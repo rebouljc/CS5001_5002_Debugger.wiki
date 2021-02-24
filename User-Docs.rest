@@ -43,10 +43,10 @@ Instructions for using the Source Code Viewer Window
 Opening a File
 *************
 To **Open a File**:
- 1. Click on the "File" Menu and then click the "Open" command.  
- 2. The respective "Open" menu will either appear in Windows OS or Linux, depending on which OS the debugger is initiated from.
+ 1. Click on the **File** Menu and then click the **Open** command.  
+ 2. The respective **Open** menu will either appear in Windows OS or Linux, depending on which OS the debugger is initiated from.
  3. Select the file from the appropriate directory and click on the **Open** button.
- 4. Alternatively, to cancel the current "Open" operation and return to your current editing work, click on the **Cancel** button.
+ 4. Alternatively, to cancel the current **Open** operation and return to your current editing work, click on the **Cancel** button.
 
 .. image:: https://github.com/rebouljc/CS5001_5002_Debugger/blob/master/SrcCodeViewer_Screenshots/SrcViewer_2.png
 
@@ -54,8 +54,15 @@ To **Open a File**:
   Closing a File
 *************
 To **Close a File**: 
- 1. Click on the "File" Menu and click on the "Close" command.
+ 1. Click on the **File** Menu and click on the **Close** command.
  2. The file will be closed.  Any unsaved changes will be discarded and the viewer window will return to its initial state.
 *************
   Saving a File
 *************  
+To **Save a File**:
+ 1. Click on the **File** menu and then click on the **Save** command.
+ 2. The respective **Save** menu will either appear in Windows OS or Linux, depending on which OS the debugger is initiated from.
+ 3. Select the file from the appropriate directory and click on the **Save** button.
+ 4. Alternatively, to cancel the current **Open** operation and return to your current editing work, click on the **Cancel** button. 
+
+.. image:: https://github.com/rebouljc/CS5001_5002_Debugger/blob/master/SrcCodeViewer_Screenshots/SrcViewer_3.png
