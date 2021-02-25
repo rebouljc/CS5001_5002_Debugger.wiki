@@ -120,6 +120,7 @@ To run the program in Windows OS
  2. Double click on the file to be run.
 Alternately, you can also run the program via the **Command Prompt** by simply typing:
  EasyDebugger in the directory where the executable is contained.
+
 ***********
 Frequently Asked Questions - FAQs
 ***********
