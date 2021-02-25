@@ -97,4 +97,13 @@ These methods are briefly illustrated in the image below:
 **********
 Installation Instructions
 **********
+1. `Linux/Ubuntu OS Installation`
+2. `Windows OS Installation`
 
+**********
+Linux/Ubuntu OS Installation
+**********
+To 
+**********
+Windows OS Installation
+**********
