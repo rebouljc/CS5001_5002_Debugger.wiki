@@ -124,3 +124,12 @@ Alternately, you can also run the program via the **Command Prompt** by simply t
 ***********
 Frequently Asked Questions - FAQs
 ***********
+How do I **Close** a **Source Code Viewer Window** if I do not want to use it anymore - i.e. I have too many windows open on the same screen?
+ 1. `Close Source Code Viewer Window`_  Take a look at this section. 
+***********
+Close Source Code Viewer Window
+***********
+To close a **Source Code Viewer Window**:
+1. Click on the **Close Window** option contained on that window's **File** menu.  
+  * Note: This option will not appear on the **File Menu** of the initial window, since currently, there would be no way to ever open an initial window.
+  * However, on every subsequent window besides the initial one, this option will appear.  Make sure to save any unused work, as clicking the option will make the window disappear permanently from the view.
