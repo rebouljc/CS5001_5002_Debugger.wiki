@@ -83,3 +83,12 @@ To **Open a File in a New Source Code Viewer Window:
 ************
 Currently, the *Cutting/Copying/Pasting* functions are enabled by the keyboard hotkeys [Ctrl + x] -cutting, [Ctrl + c] -copying, [Ctrl + v] -pasting.
  * This feature will probably be added to a separate "Edit" menu in future enhancements.
+ * **Cutting, Copying, and Pasting** are done in a line-independent fashion.  Text from one line can be copied, pasted, and/or moved from one line to another.
+ To **Copy**, **Cut**, or to **Paste** text to or from an individual line.
+ 1. Place the cursor in the desired position on a given line by moving the mouse pointer to that area and clicking.
+ 2. Highlight the text by holding down the left-mouse button while moving the mouse pointer in the direction that text should be highlighted.
+ 3. Depending on whether you want to **Copy** or **Cut** the highlighted line, use the appropriate keyboard hotkeys [Ctrl + x], [Ctrl + c], or [Ctrl + v].
+ 4. Place lace the cursor in the place on a given line that you want to move and/or copy the text to and use the [Ctrl + v] key to either **Paste** in new text or alternately, highlight the text that you would like to replace and then use [Ctrl + v] to replace the highlighted text.
+These methods are briefly illustrated in the image below:
+.. image:: https://github.com/rebouljc/CS5001_5002_Debugger/blob/master/SrcCodeViewer_Screenshots/SrcViewer_4.png  
+ 
