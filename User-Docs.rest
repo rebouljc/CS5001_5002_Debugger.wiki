@@ -81,3 +81,5 @@ To **Open a File in a New Source Code Viewer Window:
 ************
   Cutting/Copying/Pasting a line of text in a Source Code Viewer Window
 ************
+Currently, the *Cutting/Copying/Pasting* functions are enabled by the keyboard hotkeys [Ctrl + x] -cutting, [Ctrl + c] -copying, [Ctrl + v] -pasting.
+ * This feature will probably be added to a separate "Edit" menu in future enhancements.
