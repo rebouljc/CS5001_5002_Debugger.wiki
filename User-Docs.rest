@@ -6,7 +6,7 @@ Below is an overview of the debugger
     2. `Processes Display`_
     3. `Source Code Viewer Window`_
     4. `Installation Instructions`_
-    5. `Frequently Asked Questions - FAQs'_
+    5. `Frequently Asked Questions - FAQs`_
 
 .. image:: https://raw.githubusercontent.com/rebouljc/CS5001_5002_Debugger/wiki/images/overview.png
 
