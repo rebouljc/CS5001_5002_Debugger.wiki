@@ -97,13 +97,17 @@ These methods are briefly illustrated in the image below:
 **********
 Installation Instructions
 **********
-1. `Linux/Ubuntu OS Installation`
-2. `Windows OS Installation`
+The **Smashin' Debugger** application is self-contained within a single executable file which can be run on either Linux Ubuntu OS or Windows OS.
+ 1. `Linux/Ubuntu OS Installation`_
+ 2. `Windows OS Installation`_
 
 **********
 Linux/Ubuntu OS Installation
 **********
-To 
+To run the program in Linux/Ubuntu.
+ 1. Download the file and place it in a desired directory.
+ 2. Open a terminal and run the following command:
+  * ./EasyDebugger
 **********
 Windows OS Installation
 **********
