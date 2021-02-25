@@ -5,6 +5,7 @@ Below is an overview of the debugger
     1. `Start Window`_
     2. `Processes Display`_
     3. `Source Code Viewer Window`_
+    4. `Installation Instructions`_
 
 .. image:: https://raw.githubusercontent.com/rebouljc/CS5001_5002_Debugger/wiki/images/overview.png
 
@@ -93,3 +94,7 @@ These methods are briefly illustrated in the image below:
 
 .. image:: https://github.com/rebouljc/CS5001_5002_Debugger/blob/master/SrcCodeViewer_Screenshots/SrcViewer_5.png  
  
+**********
+Installation Instructions
+**********
+
