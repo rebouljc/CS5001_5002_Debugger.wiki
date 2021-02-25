@@ -108,6 +108,14 @@ To run the program in Linux/Ubuntu.
  1. Download the file and place it in a desired directory.
  2. Open a terminal and run the following command:
   * ./EasyDebugger
+You may also run the program via the Ubuntu/Linux Graphical User Interface by:
+ 1. Navigating to the directory where the "EasyDebugger" executable is placed
+ 2. Double clicking on the file to be run
 **********
 Windows OS Installation
 **********
+To run the program in Windows OS
+ 1. Navigate to the directory where the "EasyDebugger" executable is placed.
+ 2. Double click on the file to be run.
+Alternately, you can also run the program via the **Command Prompt** by simply typing:
+ EasyDebugger in the directory where the executable is contained.
