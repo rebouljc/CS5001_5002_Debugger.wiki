@@ -28,7 +28,7 @@ Typing in ``-x`` will filter out all instances of ``x``. Typing in ``x`` without
 **************************
 Source Code Viewer Window
 **************************
-.. image:: https://github.com/rebouljc/CS5001_5002_Debugger/blob/master/SrcCodeViewer_Screenshots/SrcViewer_1.png
+.. image:: https://github.com/rebouljc/CS5001_5002_Debugger/wiki/SrcCodeViewer_Screenshots/SrcViewer_1.png
 
 The **Source Code Viewer Window** allows the user to:
   * Load and edit the code in a given source file from any file extension.
@@ -52,7 +52,7 @@ To **Open a File**:
  3. Select the file from the appropriate directory and click on the **Open** button.
  4. Alternatively, to cancel the current **Open** operation and return to your current editing work, click on the **Cancel** button.
 
-.. image:: https://github.com/rebouljc/CS5001_5002_Debugger/blob/master/SrcCodeViewer_Screenshots/SrcViewer_2.png
+.. image:: https://github.com/rebouljc/CS5001_5002_Debugger/wiki/SrcCodeViewer_Screenshots/SrcViewer_2.png
 
 *************
   Closing a File
@@ -69,7 +69,7 @@ To **Save a File**:
  3. Select the file from the appropriate directory and click on the **Save** button.
  4. Alternatively, to cancel the current **Open** operation and return to your current editing work, click on the **Cancel** button. 
 
-.. image:: https://github.com/rebouljc/CS5001_5002_Debugger/blob/master/SrcCodeViewer_Screenshots/SrcViewer_3.png
+.. image:: https://github.com/rebouljc/CS5001_5002_Debugger/wiki/SrcCodeViewer_Screenshots/SrcViewer_3.png
 ************
   Opening a File in a New Source Code Viewer Window
 ************
@@ -78,7 +78,7 @@ To **Open a File in a New Source Code Viewer Window:
  2. A new blank **Source Code Viewer Window** will be created, in which either the same file or another file can be independently edited.
  3. The user can create as many instances of the **Source Code Viewer Window** as are desired.  
 
-.. image:: https://github.com/rebouljc/CS5001_5002_Debugger/blob/master/SrcCodeViewer_Screenshots/SrcViewer_4.png
+.. image:: https://github.com/rebouljc/CS5001_5002_Debugger/wiki/SrcCodeViewer_Screenshots/SrcViewer_4.png
 
 ************
   Cutting/Copying/Pasting a line of text in a Source Code Viewer Window
@@ -93,7 +93,7 @@ Currently, the *Cutting/Copying/Pasting* functions are enabled by the keyboard h
  4. Place lace the cursor in the place on a given line that you want to move and/or copy the text to and use the [Ctrl + v] key to either **Paste** in new text or alternately, highlight the text that you would like to replace and then use [Ctrl + v] to replace the highlighted text.
 These methods are briefly illustrated in the image below:
 
-.. image:: https://github.com/rebouljc/CS5001_5002_Debugger/blob/master/SrcCodeViewer_Screenshots/SrcViewer_5.png  
+.. image:: https://github.com/rebouljc/CS5001_5002_Debugger/wiki/SrcCodeViewer_Screenshots/SrcViewer_5.png  
  
 **********
 Installation Instructions
