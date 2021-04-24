@@ -16,10 +16,9 @@ Start Normal Target Program
 :Description: 
     1. Enter the target path of an executable to debug
     2. Press the `Start` button
-:Expected results: The target program should start and the debugger should indicate that the target program has launched
+:Expected Results: The target program should start and the debugger should indicate that the target program has launched
+:Actual Results: Test passed successfully.
     
-
-
 Start Abnormal Target Program
 """"""""""""""""""""
 :Test ID: 2
@@ -28,7 +27,8 @@ Start Abnormal Target Program
 :Description: 
     1. Enter an invalid path to the start window
     2. Press the `Start` button
-:Expected results: The debugger should indicate to the user that the path is invalid
+:Expected Results: The debugger should indicate to the user that the path is invalid
+:Actual Results: Test passed successfully.
 
 Verify list of running processes is correctly displayed while running application in Windows OS.
 """"""""""""""""""""
@@ -40,7 +40,8 @@ Verify list of running processes is correctly displayed while running applicatio
     2. Navigate to the "Processes" window.
     3. Verify that the list of all running processes is displayed.
 
-:Expected results: A list of all running processes on a given system should be displayed while launching the application in the Windows OS.
+:Expected Results: A list of all running processes on a given system should be displayed while launching the application in the Windows OS.
+:Actual Results: Test passed successfully.
 
 
 Set Breakpoint and verify that program pauses at the breakpoint
@@ -53,7 +54,8 @@ Set Breakpoint and verify that program pauses at the breakpoint
     2. Enter the target path of an executable to debug
     3. Set a Breakpoint
     4. Press the 'Start' Button
-:Expected results: The debugger should pause where the breakpoint was set
+:Expected Results: The debugger should pause where the breakpoint was set
+:Actual Results: Test partially passed.  Breakpoints were able to be set within the application, but errors were encountered when attempting to get the program to pause at the point in the assembly code where the breakpoint was actually set.
 
 
 Continue
@@ -67,8 +69,8 @@ Continue
     3. Set a Breakpoint
     4. Press the 'Start' Button
     5. Press the 'Continue' Button
-:Expected results: The debugger should continue executing the program until it reaches another breakpoint or the program finishes
-
+:Expected Results: The debugger should continue executing the program until it reaches another breakpoint or the program finishes
+:Actual Results: This previous test had not fully passed and while attempting to execute this test, errors were encountered as well. 
 
 Step Forward
 """"""""""""""""""""
@@ -81,8 +83,8 @@ Step Forward
     3. Set a Breakpoint
     4. Press the 'Start' Button
     5. Press the 'Step Forward' Button
-:Expected results: The debugger should step forward to the next section of code
-
+:Expected Results: The debugger should step forward to the next section of code
+:Actual Results:  This test was not successful, as difficulties were experienced when actually setting a breakpoint within the application. 
 
 Stop
 """"""""""""""""""""
@@ -95,8 +97,8 @@ Stop
     3. Set a Breakpoint
     4. Press the 'Start' Button
     5. Press the 'Stop' Button
-:Expected results: The debugger should stop executing the current program
-
+:Expected Results: The debugger should stop executing the current program
+:Actual Results:  This test only partially passed, since errors were encountered while attempting to set breakpoints within the assembly code.   
 
 Read Debugee Process Memory
 """"""""""""""""""""
@@ -111,7 +113,8 @@ Read Debugee Process Memory
      4.	If it fails, then a call to the GetLastError(…) in the <errhandlingapi.h> library should return a 32-bit error code, which can be converted into 
         a HRESULT value using the HRESULT_FROM_WIN32 macro in the <winerror.h> library.   
 :Expected results: The execution of steps 1-3 should lead to ReadProcessMemory(…) returning a value of 0 if successful.  The contents of memory can then 
-                   be examined, initially, within the Visual Studio Debugger.  
+                   be examined, initially, within the Visual Studio Debugger.
+:Actual Results: This test was not executed, since it became out-of-scope for the portion of the application that was completed.   
 
 Write to Debugee Process Memory
 """"""""""""""""""""
@@ -131,10 +134,11 @@ Write to Debugee Process Memory
      8.	If the call fails, then step 4 of this test case can be executed to determine the error.  In order to verify that the contents of the memory have 
         been changed, ReadProcessMemory(…) can be called again and the memory contents examined for the change by reading the bytes obtained in step 3 
         into memory and the subsequent values of step 8 into memory and comparing the results.    
-:Expected results: The execution of steps 1-8 should lead to WriteProcessMemory(…) returning a value of zero if successful, and a comparison of the 
+:Expected Results: The execution of steps 1-8 should lead to WriteProcessMemory(…) returning a value of zero if successful, and a comparison of the 
                    values obtained in steps 3 and 8 should return a value of not equal, if the contents of the process’s memory have been altered.  They 
                    can then be visually examined in the Visual Studio Debugger.  The debugee process may also potentially throw an unhandled exception 
                    and the process will call ExitProcess() and either terminate or ask the developer if they would like to debug the application.  
+:Actual Results: This test was not executed, since it became out-of-scope for the portion of the application that was completed. 
 
 Execute Debugger Exception Hook and Catch Debugee Exception
 """"""""""""""""""""
@@ -168,7 +172,7 @@ Execute Debugger Exception Hook and Catch Debugee Exception
                    one of the listed DWORD exceptions in the Windows API.  This can be verified by 
                    either converting the exception into a message that is retained in a struct/class 
                    within memory or written to a file.     
-
+:Actual Results: This test was not executed, since it became out-of-scope for the portion of the application that was completed. 
 
 Test Case Matrix
 ================
